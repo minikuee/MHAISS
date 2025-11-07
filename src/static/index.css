@@ -1,0 +1,25 @@
+/* src/index.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Override PrimeReact styles for responsive design */
+.p-inputtext {
+  @apply w-full p-2 sm:p-3 border border-gray-300 rounded-md text-sm sm:text-base focus:outline-none focus:ring-2 focus:ring-blue-500;
+}
+
+.p-button {
+  @apply w-full sm:w-auto px-4 sm:px-6 py-2 sm:py-3 rounded-md text-sm sm:text-base font-medium focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500;
+}
+
+.p-calendar {
+  @apply w-full;
+}
+
+.p-dropdown {
+  @apply w-full text-sm sm:text-base;
+}
+
+.p-dropdown-panel {
+  @apply text-sm sm:text-base;
+}

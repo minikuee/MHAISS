@@ -1,0 +1,7 @@
+POST http://localhost:5000/api/verifyApplicant
+Content-Type: application/json
+
+{
+  "fullname": "Kasaona Minikuee",
+  "birthDate": "1985-04-03"
+}
